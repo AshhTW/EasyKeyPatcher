@@ -1,0 +1,13 @@
+EasyKeyPatcher is a graphical one-click wrapper based on KeyPatcher.
+
+Upstream project:
+https://github.com/ambiennt/KeyPatcher
+
+KeyPatcher copyright belongs to its original author(s).
+EasyKeyPatcher reuses the same Xbox Live authentication public-key scan and replacement approach:
+it searches for the old public key bytes and replaces them with the new public key bytes only when
+the expected pattern is present.
+
+License:
+This project is distributed under the GNU Affero General Public License v3.0.
+See LICENSE for the full license text.

@@ -22,8 +22,6 @@ While scanning, the app shows a moving progress bar, elapsed time, and the numbe
 
 ## Getting Older Minecraft Versions
 
-EasyKeyPatcher does not download, install, unpack, or repack Minecraft. It only patches an existing `Minecraft.Windows.exe`.
-
 If you need an older Minecraft for Windows version, you can use [MCMrARM's MCLauncher](https://github.com/MCMrARM/mc-w10-version-launcher).
 
 After installing or extracting an older version with that launcher, run EasyKeyPatcher and choose `Scan` or `Choose file`.

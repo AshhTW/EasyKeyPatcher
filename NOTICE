@@ -8,6 +8,8 @@ EasyKeyPatcher reuses the same Xbox Live authentication public-key scan and repl
 it searches for the old public key bytes and replaces them with the new public key bytes only when
 the expected pattern is present.
 
+Also thanks to SFYC.
+
 License:
 This project is distributed under the GNU Affero General Public License v3.0.
 See LICENSE for the full license text.
